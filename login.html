@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>طبيب نفسي AI – تسجيل الدخول</title>
+  <link href="styless.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">طبيب نفسي<span>AI</span></a>
+    <nav class="menu" id="navMenu">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="courses.html">التمارين والدروس</a>
+      <a href="login.html" class="btn btn-outline active">تسجيل الدخول</a>
+    </nav>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container grid2">
+    <div>
+      <h1>أهلًا بعودتك 👋</h1>
+      <p class="muted">سجّل دخولك للوصول إلى خطّتك المفضّلة وحفظ تقدّمك على جهازك.</p>
+      <form id="loginForm" class="card form">
+        <label>البريد الإلكتروني
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>كلمة المرور
+          <input type="password" name="password" placeholder="••••••••" required minlength="6" />
+        </label>
+        <button class="btn" type="submit">تسجيل الدخول</button>
+        <p id="loginMsg" class="muted small"></p>
+      </form>
+      <div class="tip">
+        <strong>ملاحظة:</strong> هذا نظام دخول تجريبي ومحلي (بدون خادم). يتم خزن الحالة على جهازك فقط.
+      </div>
+    </div>
+    <div>
+      <div class="hero-card">
+        <p>هل تعلم؟</p>
+        <p>المواظبة على تمارين التعرض التدريجي (خطوات صغيرة ومتكرّرة) تساعد في تقليل الحساسية للمواقف الاجتماعية.</p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container tiny">© 2025 طبيب نفسي بالذكاء الاصطناعي</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

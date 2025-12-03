@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>طبيب نفسي بالذكاء الاصطناعي – الصفحة الرئيسية</title>
+  <link href="styless.css" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <a class="logo" href="index.html">طبيب نفسي<span>AI</span></a>
+    <nav class="menu" id="navMenu">
+      <a href="index.html" class="active">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="courses.html">التمارين والدروس</a>
+      <a href="login.html" class="btn btn-outline">تسجيل الدخول</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="فتح القائمة">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container grid2">
+      <div>
+        <h1>ادعم نفسك.. بخطوات صغيرة ولطيفة 💙</h1>
+        <p class="lead">
+          منصّة عربية تساعدك على فهم مستوى الرهاب الاجتماعي لديك عبر تحليل قصير، مع نصائح وتمارين علمية مبسّطة لتحسين ثقتك بنفسك.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#assessment">ابدأ التقييم الآن</a>
+          <a class="btn btn-ghost" href="courses.html">استكشف التمارين</a>
+        </div>
+        <ul class="trust-badges">
+          <li>واجهات لطيفة وسهلة</li>
+          <li>خصوصية محفوظة</li>
+          <li>نصائح مبنية على مبادئ CBT</li>
+        </ul>
+      </div>
+      <div>
+        <div class="hero-card">
+          <p>✨ جرّب تمارين التنفّس السريع:</p>
+          <ol>
+            <li>شهيق 4 ثوانٍ</li>
+            <li>حفظ النفس 4 ثوانٍ</li>
+            <li>زفير 6 ثوانٍ</li>
+          </ol>
+          <small>كرّر الدورة 4 مرات لتهدئة القلق.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Assessment -->
+  <section id="assessment" class="section">
+    <div class="container">
+      <h2>تقييم مبسّط للرهاب الاجتماعي</h2>
+      <p class="muted">هذا التقييم ليس تشخيصًا طبيًا، إنما مؤشر تقريبي لمستوى الانزعاج الاجتماعي لديك.</p>
+
+      <form id="quizForm" class="card quiz">
+        <div class="quiz-item">
+          <label>1) أشعر بتوتر شديد قبل التحدث أمام مجموعة.</label>
+          <select name="q1" required>
+            <option value="">اختر...</option>
+            <option value="0">أبدًا</option>
+            <option value="1">نادرًا</option>
+            <option value="2">أحيانًا</option>
+            <option value="3">غالبًا</option>
+            <option value="4">دائمًا</option>
+          </select>
+        </div>
+        <div class="quiz-item">
+          <label>2) أتجنب التعرّف على أشخاص جدد بسبب الخجل.</label>
+          <select name="q2" required>
+            <option value="">اختر...</option>
+            <option value="0">أبدًا</option>
+            <option value="1">نادرًا</option>
+            <option value="2">أحيانًا</option>
+            <option value="3">غالبًا</option>
+            <option value="4">دائمًا</option>
+          </select>
+        </div>
+        <div class="quiz-item">
+          <label>3) تقلقني فكرة أن يتم تقييمي سلبًا.</label>
+          <select name="q3" required>
+            <option value="">اختر...</option>
+            <option value="0">أبدًا</option>
+            <option value="1">نادرًا</option>
+            <option value="2">أحيانًا</option>
+            <option value="3">غالبًا</option>
+            <option value="4">دائمًا</option>
+          </select>
+        </div>
+        <div class="quiz-item">
+          <label>4) أشعر بخفقان أو رجفة في المواقف الاجتماعية.</label>
+          <select name="q4" required>
+            <option value="">اختر...</option>
+            <option value="0">أبدًا</option>
+            <option value="1">نادرًا</option>
+            <option value="2">أحيانًا</option>
+            <option value="3">غالبًا</option>
+            <option value="4">دائمًا</option>
+          </select>
+        </div>
+        <div class="quiz-item">
+          <label>5) ألوم نفسي طويلًا بعد المواقف الاجتماعية.</label>
+          <select name="q5" required>
+            <option value="">اختر...</option>
+            <option value="0">أبدًا</option>
+            <option value="1">نادرًا</option>
+            <option value="2">أحيانًا</option>
+            <option value="3">غالبًا</option>
+            <option value="4">دائمًا</option>
+          </select>
+        </div>
+
+        <button class="btn" type="submit">احسب النسبة</button>
+      </form>
+
+      <div id="resultPanel" class="card result hidden" aria-live="polite">
+        <h3>نتيجتك التقريبية</h3>
+        <p class="big" id="scoreText">—%</p>
+        <div id="adviceBox" class="advice"></div>
+        <a class="btn btn-outline" href="courses.html">اذهب إلى التمارين المناسبة</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="index.html">طبيب نفسي<span>AI</span></a>
+      <p class="muted">هذه المنصة لأغراض التعليم والدعم الذاتي ولا تُعتبر بديلاً عن الاستشارة الطبية المتخصّصة.</p>
+    </div>
+    <div>
+      <h4>روابط سريعة</h4>
+      <ul class="list">
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="courses.html">الدروس والتمارين</a></li>
+        <li><a href="login.html">تسجيل الدخول</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>الخصوصية</h4>
+      <p class="muted">لا نقوم بحفظ إجابات التقييم على خوادم خارجية. يتم الحفظ على جهازك فقط (LocalStorage).</p>
+    </div>
+  </div>
+  <div class="container tiny">© 2025 طبيب نفسي بالذكاء الاصطناعي</div>
+</footer>
+
+<!-- Chatbot -->
+<button class="chat-toggle" id="chatToggle" aria-label="فتح الدردشة">💬</button>
+<div class="chatbot hidden" id="chatbot" aria-live="polite">
+  <div class="chat-header">
+    <strong>مساعد لطيف</strong>
+    <button id="chatClose" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="chat-body" id="chatBody">
+    <div class="bot">مرحبًا! أنا شات بوت بإجابات محدودة. اسألني عن: <em>تعريف الرهاب الاجتماعي</em>، <em>تمارين</em>، <em>نصيحة سريعة</em>، <em>تسجيل الدخول</em>، <em>وداعًا</em>.</div>
+  </div>
+  <form class="chat-input" id="chatForm">
+    <input type="text" id="chatText" placeholder="اكتب سؤالك هنا..." aria-label="رسالة">
+    <button class="btn" type="submit">إرسال</button>
+  </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
